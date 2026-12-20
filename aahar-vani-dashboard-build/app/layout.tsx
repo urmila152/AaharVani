@@ -1,4 +1,4 @@
-import { Analytics } from '@vercel/analytics/next'
+
 import { Geist, Geist_Mono, Noto_Sans, Noto_Sans_Bengali, Noto_Sans_Tamil } from 'next/font/google'
 import type { Metadata, Viewport } from 'next'
 
@@ -47,7 +47,6 @@ export default function RootLayout({
     <html lang="en" className="bg-background">
       <body className={`${geistSans.variable} ${geistMono.variable} ${notoSans.variable} ${notoSansBengali.variable} ${notoSansTamil.variable} font-sans antialiased`}>
         {children}
-        {process.env.NODE_ENV === 'production' && <Analytics />}
       </body>
     </html>
   )
